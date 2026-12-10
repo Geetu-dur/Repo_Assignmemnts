@@ -220,3 +220,161 @@ I used Generative AI as a learning and debugging aid in these projects, and I na
 All completed project notebooks are organized in my Google Drive portfolio folder.
 
 [View All Project Notebooks on Google Drive](https://YOUR-GOOGLE-DRIVE-LINK-HERE)
+
+
+
+========================================================================================================================================
+
+
+# Applied AI Solutions for Business and Technology<br>
+
+**Student Name: Rashmitha Rasuri**<br>
+**University: Southwest Baptist University**<br>
+**Course: CIS 5523 - Applied AI Solutions for Business and Technology**<br>
+
+---
+
+## Reflection<br>
+
+Across these seven projects, I learned how a machine learning project runs from start to finish: preparing the data, training a model, tuning it, and judging it on data it has not seen. The California housing project introduced this workflow, and I then applied it to handwritten digits, wine chemistry, a synthetic moons dataset and SMS text messages.<br>
+
+In Classification, my digit "5" detector reached about 90% accuracy, but a dummy classifier scored almost the same because the classes were imbalanced. The digit "3" model had high precision (0.9111) but lower recall (0.6554), which taught me to rely on the confusion matrix, F1-score and ROC/AUC and not on accuracy alone. In Support Vector Machines, LinearSVC would not converge on the Wine data until I scaled the features, and a tuned kernelized SVC then scored about 97.8% on the test set.<br>
+
+In Decision Trees, GridSearchCV chose a tree with a maximum depth of 6 and 17 leaf nodes, and I combined 1,000 small trees by majority vote. In Dimensionality Reduction, PCA slowed down and hurt a Random Forest but sped up an SGDClassifier by roughly five times, and t-SNE gave the clearest 2D view of MNIST. In Artificial Neural Networks, I trained a Keras network using a learning-rate search, early stopping, checkpoints and TensorBoard, and in Natural Language Processing I built an SMS spam classifier with Bag-of-Words features.<br>
+
+These projects built my skills in data preprocessing, model tuning, model evaluation and visualization, and in explaining results clearly. They are academic assignments, but they gave me practice with the steps real projects depend on, and my notebooks connected the methods to business uses such as fraud detection, image recognition, marketing, IT support, demand forecasting and spam filtering.<br>
+
+## AI Statement<br>
+
+I used Gemini as a supporting tool in four projects. In Classification, it helped me generate and modify parts of the code, understand binary classification and model evaluation, and debug errors. In Support Vector Machines, I used it to generate code and to solve and debug errors. In Decision Trees, I used it to research topics, understand the code, and fix, run and debug it. In Natural Language Processing, I used it to explain unfamiliar Python functions and NLP concepts, to understand errors, and to follow the code step by step. In Dimensionality Reduction and Artificial Neural Networks, my notebooks refer only to "AI" or "AI tools" without naming one: in Dimensionality Reduction, AI helped me learn the differences between PCA and t-SNE and understand the code and outputs, and in Artificial Neural Networks, it helped me debug, resolve execution errors, understand the code, learn how the Keras model is organized and visualize the network. My Machine Learning Review notebook has no AI statement, so I make no claim about AI use there. I used AI to learn and troubleshoot and not to replace my own understanding.<br>
+
+## Projects Completed in This Course<br>
+
+### Project 1 Chapter 1: Machine Learning Review<br>
+
+An end-to-end regression workflow on the California housing dataset, covering data exploration, preprocessing pipelines, model comparison with cross-validation, hyperparameter search and a final test-set evaluation.<br>
+
+### Project 2 Chapter 3: Classification<br>
+
+Built MNIST digit classifiers for the digits "5" and "3" with SGDClassifier, evaluated with confusion matrices, precision, recall, F1-score and ROC/AUC, and learned why accuracy can mislead on imbalanced data.<br>
+
+### Project 3 Chapter 5: Support Vector Machines<br>
+
+Trained LinearSVC and kernelized SVC models on the Wine dataset, fixed non-convergence by scaling the features, and tuned C and gamma with RandomizedSearchCV.<br>
+
+### Project 4 Chapter 6: Decision Trees<br>
+
+Tuned a Decision Tree on the moons dataset with GridSearchCV and built a 1,000-tree majority-vote forest, while studying overfitting and business uses of Decision Trees.<br>
+
+### Project 5 Chapter 8: Dimensionality Reduction<br>
+
+Compared Random Forest and SGDClassifier training on MNIST with and without PCA, and visualized the digits in two dimensions with t-SNE against PCA, LLE, MDS and LDA.<br>
+
+### Project 6 Chapter 10: Artificial Neural Networks<br>
+
+Built and trained a deep neural network on MNIST in TensorFlow/Keras using a learning-rate search, early stopping, model checkpoints and TensorBoard, and wrote about the perceptron, the drawbacks of neural networks and their applications.<br>
+
+### Project 7 Chapter 16: Natural Language Processing<br>
+
+Created an SMS spam classifier by cleaning text, applying Bag-of-Words with CountVectorizer and training a Keras network, then evaluated it and added a Graphviz flowchart and an interactive classifier.<br>
+
+## Technologies and Tools Used<br>
+
+- Python<br>
+- Jupyter Notebook<br>
+- NumPy and pandas<br>
+- Matplotlib and Seaborn<br>
+- scikit-learn and SciPy<br>
+- TensorFlow / Keras and TensorBoard<br>
+- NLTK and Hugging Face datasets<br>
+- Graphviz and ipywidgets<br>
+- GitHub<br>
+
+## Link to the Project Notebooks:<br>
+
+All my completed project notebooks are organized in my Google Drive portfolio folder.<br>
+
+[Link to Project on Google](https:// put the public link from Google drive here )<br>
+
+---
+
+## Conclusion<br>
+
+Completing these seven projects helped me connect machine learning theory with hands-on practice, one technique at a time. I look forward to applying these skills to future projects and real-world problems.<br>
+
+**Thank you for visiting my portfolio!**<br>
+
+
+
+==============================================================================================================================================================
+
+# Applied AI Solutions for Business and Technology<br>
+
+**Ravali Gangadi**<br>
+Southwest Baptist University<br>
+CIS 5523 - Applied AI Solutions for Business and Technology<br>
+
+---
+
+## Reflection<br>
+
+**What I learned across all modules**<br>
+In this course I completed seven projects that took me from the basics of machine learning to neural networks and natural language processing. I started with a review of machine learning concepts and an end-to-end project, then moved on to classification with MNIST, Support Vector Machines on the Wine dataset, Decision Trees, Dimensionality Reduction with PCA and t-SNE, Artificial Neural Networks with Keras, and an NLP project that classifies SMS messages as spam or ham.<br>
+One of my biggest lessons came from the classification project. The model for digit 5 reached about 90% accuracy, but a dummy classifier could get almost the same score because the classes are imbalanced. For digit 3, the precision (0.9111), recall (0.6554), F1-score (0.7624), and ROC-AUC (0.9599) gave me a much clearer picture of how the model really performed.<br>
+I also learned that overfitting is a real concern. Decision Trees can memorize training data, and neural networks can overfit when they are not designed or trained properly.<br>
+
+**Skills I developed**<br>
+- Data preprocessing: cleaning data, handling missing values, encoding, feature scaling, and building pipelines. For text, I cleaned messages by lowercasing, removing punctuation and stopwords, and converting them to numbers with Bag-of-Words.<br>
+- Model training and evaluation: cross-validation, confusion matrix, precision, recall, F1-score, and ROC-AUC.<br>
+- Model tuning: Grid Search and Randomized Search, tuning C and gamma for the SVM, and controlling tree size in Decision Trees.<br>
+- Visualization: plotting results with Matplotlib, visualizing PCA and t-SNE projections, and comparing predicted and actual results.<br>
+- Tools: Python, NumPy, Pandas, Matplotlib, Scikit-learn, and TensorFlow/Keras.<br>
+
+**How these projects prepare me for real-world ML tasks**<br>
+These projects gave me practice with the full workflow of a machine learning task: understanding the data, preparing it, choosing a model, training it, tuning it, and judging the results with suitable metrics. The topics connect to real uses such as fraud detection, loan approval, healthcare diagnosis support, and spam filtering. My NLP spam classifier reached about 98.4% test accuracy, and my neural network reached about 97.9% on the MNIST test data, so I now have hands-on experience building models that give useful results on real datasets.<br>
+
+## AI Statement<br>
+
+I used Generative AI tools, mainly Gemini, as a learning assistant during these projects. I used it to understand the assignment instructions, to understand the code and the concepts behind it, and to get help with parts of the Python code. When I ran into errors, I used it to debug them and find possible fixes. It also helped me understand the outputs and evaluation metrics when I was not sure what the results meant, and in the neural network project it helped me visualize the model so I could understand its structure better. I read the explanations, ran the code myself, checked the results, and made changes where they were needed. I wrote my own answers and reflections for each assignment, and I am responsible for the work I submitted.<br>
+
+## Projects Completed in This Course<br>
+
+**Project 1 Chapter 1: Machine Learning Review**<br>
+I reviewed the fundamentals of machine learning and worked through an end-to-end machine learning project on housing data. This covered exploring and visualizing the data, preparing it with pipelines, training several models, comparing them with cross-validation, and fine-tuning the best one with Grid Search and Randomized Search.<br>
+
+**Project 2 Chapter 3: Classification**<br>
+I trained binary classifiers on the MNIST dataset for the digits 5 and 3 and measured them with cross-validation, the confusion matrix, precision, recall, F1-score, and the ROC curve.<br>
+
+**Project 3 Chapter 5: Support Vector Machines**<br>
+I trained SVM models on the Wine dataset, compared LinearSVC with kernelized SVM, and tuned C and gamma with randomized search.<br>
+
+**Project 4 Chapter 6: Decision Trees**<br>
+I trained Decision Tree classifiers, looked at how they split the data, and wrote about overfitting and real-world uses such as loan approval and patient classification.<br>
+
+**Project 5 Chapter 8: Dimensionality Reduction**<br>
+I used PCA and t-SNE to reduce features and visualize high-dimensional data, and compared classifier performance before and after reducing the dimensions.<br>
+
+**Project 6 Chapter 10: Artificial Neural Networks**<br>
+I built and trained neural networks with Keras, evaluated them on test data, and wrote about how a perceptron works and the advantages and disadvantages of ANNs.<br>
+
+**Project 7 Chapter 16: Natural Language Processing**<br>
+I built an SMS spam classifier using text preprocessing, tokenization, Bag-of-Words with CountVectorizer, and a TensorFlow/Keras neural network, and tested it with an interactive interface.<br>
+
+## Link to the Project Notebooks<br>
+
+[Link to Project on Google](https://PASTE-PUBLIC-GOOGLE-DRIVE-LINK-HERE)<br>
+
+---
+
+## Conclusion<br>
+
+Completing these seven projects was a valuable learning experience for me. Each assignment showed me a different machine learning technique, and doing the work myself helped me connect the theory from the chapters with real programming. I can now choose a suitable algorithm, prepare the data, train a model, and judge the results with metrics such as precision, recall, and F1-score along with accuracy.<br>
+This course has increased my interest in Artificial Intelligence and how it can be used in business and technology. I look forward to using these skills in future projects and real-world work.<br>
+
+**Thank you for visiting my AI for Business Learning Portfolio!**<br>
+
+=======================================================================================================================================================
+
+
+
+
